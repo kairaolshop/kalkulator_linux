@@ -1,0 +1,17 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Kalkulator
+Name[id]=Kalkulator
+GenericName=Kalkulator Ilmiah
+GenericName[id]=Kalkulator Ilmiah
+Comment=Kalkulator iPhone Style — Standar dan Saintifik
+Comment[id]=Kalkulator gaya iPhone dengan mode Standar dan Saintifik
+# Ganti /home/NAMA_USER dengan path kamu yang sebenarnya
+Exec=/usr/bin/python3 /home/candi/.local/share/kalkulator/kalkulator.py
+Icon=accessories-calculator
+Terminal=false
+Categories=Utility;Calculator;Education;
+Keywords=kalkulator;hitung;matematika;sains;calculator;
+StartupWMClass=kalkulator
+StartupNotify=true
